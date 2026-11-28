@@ -5,11 +5,11 @@
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUm0ycER5cW1HbHcrRGRnNzJsd29LTHRGU05SUWE1T1A1VHpYVDNrbUZXSnRicm1WN2tyRWxKVVJoVXhxQVNBWGgyZEhWSUxwdW03d0dlcEh2RGVXQ0gwcE8vUUs0NGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njc3NTg3CWZpbGU6QnJhaW5zVHJ1c3QgTWVkaWEgUGxheWVyXzEuMS4wLWJldGEuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS4xLjAtYmV0YS4yCnNaTFZ6RU81QXlnQ0FuU2J6RjF4TFFDM3VzbXNpSDZVQ0EzN1FwTllNandpYlNoTUZkdVBaT21IdExUY1Z6WUVkb3JGWCtsWWZmNEpNRCs2RC9yVERBPT0K",
-      "url": "https://github.com/Geffish/multimedia-player-releases/releases/download/v1.1.0-beta.2/BrainsTrust_Media_Player_1.1.0-beta.2_x64-setup.msi"
+      "url": "https://github.com/Geffish/multimedia-player-releases/releases/download/v1.1.0-beta.2/BrainsTrustMediaPlayer_1.1.0.beta.2_x64.setup.msi"
     },
     "windows-x86_64-msi": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUm0ycER5cW1HbHcrRGRnNzJsd29LTHRGU05SUWE1T1A1VHpYVDNrbUZXSnRicm1WN2tyRWxKVVJoVXhxQVNBWGgyZEhWSUxwdW03d0dlcEh2RGVXQ0gwcE8vUUs0NGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njc3NTg3CWZpbGU6QnJhaW5zVHJ1c3QgTWVkaWEgUGxheWVyXzEuMS4wLWJldGEuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS4xLjAtYmV0YS4yCnNaTFZ6RU81QXlnQ0FuU2J6RjF4TFFDM3VzbXNpSDZVQ0EzN1FwTllNandpYlNoTUZkdVBaT21IdExUY1Z6WUVkb3JGWCtsWWZmNEpNRCs2RC9yVERBPT0K",
-      "url": "https://github.com/Geffish/multimedia-player-releases/releases/download/v1.1.0-beta.2/BrainsTrust_Media_Player_1.1.0-beta.2_x64-setup.msi"
+      "url": "https://github.com/Geffish/multimedia-player-releases/releases/download/v1.1.0-beta.2/BrainsTrustMediaPlayer_1.1.0.beta.2_x64.setup.msi"
     }
   }
 }
